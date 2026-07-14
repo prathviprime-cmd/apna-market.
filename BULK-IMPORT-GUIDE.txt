@@ -1,0 +1,33 @@
+APNA MARKET BULK PRODUCT IMPORT
+
+1. Open /admin and login.
+2. Go to "Bulk Import".
+3. Download the CSV template.
+4. Fill up to 5,000 products in one file.
+5. Upload CSV or JSON.
+
+Required columns:
+- title
+- price
+
+Recommended columns:
+- sku (same SKU updates the existing product)
+- brand
+- model
+- category
+- subcategory
+- mrp
+- stock
+- description
+- image1 to image6
+- specifications (example: Storage:128GB|RAM:8GB)
+- status
+
+Images:
+Use direct image URLs in image1...image6. Use licensed supplier/CDN images. The first image is used on product cards and all images appear in the product gallery where supported.
+
+Import modes:
+- Add + update by SKU
+- Replace active catalogue
+
+Maximum: 5,000 products per import file.
